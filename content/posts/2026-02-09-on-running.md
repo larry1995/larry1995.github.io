@@ -1,7 +1,7 @@
 ---
 title: "On running before the lab meeting"
 date: 2026-02-09
-draft: false
+draft: true
 tags: ["personal", "running", "habits"]
 categories: ["Random"]
 summary: "Not about pipelines. A short personal post about why I started running the trails near the institute before work, and what it does for the rest of my day."

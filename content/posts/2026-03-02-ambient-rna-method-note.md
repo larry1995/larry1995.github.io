@@ -1,7 +1,7 @@
 ---
 title: "Method note: ambient RNA correction changed which genes were 'differentially expressed'"
 date: 2026-03-02
-draft: false
+draft: true
 tags: ["method-note", "scRNA-seq", "ambient-RNA", "differential-expression"]
 categories: ["Research Notes"]
 summary: "A short note documenting a case where running ambient-RNA decontamination before differential expression flipped several of our top hits. Saved here so I remember to always check."
@@ -19,8 +19,9 @@ cells getting counted in every droplet — not real biology.
 ## What I did
 
 I re-ran the count matrix through an ambient-RNA correction step (the SoupX /
-`decontX`-style approach; exact tool is a placeholder here) **before** redoing
-the differential expression, instead of working from the raw counts.
+`decontX`-style approach; the exact tool and version should be recorded before
+publishing this draft) **before** redoing the differential expression, instead
+of working from the raw counts.
 
 ```r
 # illustrative, R-flavored pseudocode

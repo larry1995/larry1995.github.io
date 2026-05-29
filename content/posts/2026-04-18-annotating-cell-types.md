@@ -1,7 +1,7 @@
 ---
 title: "Annotating cell types in an aging scRNA-seq dataset without losing your mind"
 date: 2026-04-18
-draft: false
+draft: true
 tags: ["scRNA-seq", "scanpy", "cell-annotation", "aging", "tutorial"]
 categories: ["Bioinformatics", "How-to"]
 summary: "A practical, opinionated walkthrough from a raw count matrix to confidently labeled cell types in an aging tissue dataset — and why marker-gene dotplots are still your best friend."
@@ -14,7 +14,7 @@ confidently in the meeting and then quietly panics at their desk. This is the
 workflow I actually use, written down so I stop reinventing it every project.
 
 > All gene names, cluster numbers, and thresholds below are illustrative
-> placeholders. Tune them to your data.
+> examples. Tune them to your data.
 
 ## 0. Assume nothing about your QC
 
@@ -85,7 +85,7 @@ plotted as a dotplot.
 
 ```python
 marker_genes = {
-    "Beta": ["Ins1", "Ins2", "Mafa"],          # placeholders
+    "Beta": ["Ins1", "Ins2", "Mafa"],          # example genes
     "Alpha": ["Gcg", "Arx"],
     "Delta": ["Sst"],
     "Endothelial": ["Pecam1", "Cdh5"],

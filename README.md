@@ -1,6 +1,6 @@
 # Hao Cheng — personal website
 
-A clean, minimal academic homepage + blog, built with **[Hugo](https://gohugo.io/)**
+A clean, minimal academic profile site, built with **[Hugo](https://gohugo.io/)**
 and the **[PaperMod](https://github.com/adityatelange/hugo-PaperMod)** theme,
 deployed to **GitHub Pages**. Inspired by the layout of clean academic blogs like
 `yfhe.net`.
@@ -55,12 +55,13 @@ Other content lives in:
 
 | Page          | File                         |
 | ------------- | ---------------------------- |
-| Homepage hero | `hugo.yaml` → `homeInfoParams`|
+| Homepage intro | `hugo.yaml` -> `homeInfoParams`|
 | About         | `content/about.md`           |
-| Publications  | `content/publications/_index.md` |
 | Projects      | `content/projects/_index.md` |
-| CV            | `content/cv.md` (+ `static/cv.pdf`) |
-| Profile photo | `static/images/profile.svg`  |
+| CV            | `content/cv.md`              |
+| Blog drafts   | `content/posts/`             |
+| Publications draft | `content/publications/_index.md` |
+| Profile avatar | `static/images/profile.svg` |
 
 ---
 
@@ -100,30 +101,27 @@ This repo is set up as a **user site** (`https://larry1995.github.io/`).
 
 ---
 
-## 4. ✅ Replace-these checklist (before sharing widely)
+## 4. Content to add later
 
-Search the repo for `PLACEHOLDER`, `SAMPLE`, `[Your`, and `20XX` to catch
-everything. Key items:
+The public build is intentionally conservative: it only publishes details that
+are already supported by this repository. Add the items below when the exact
+details are ready.
 
-- [ ] **Profile photo** — replace `static/images/profile.svg` with a real photo
-      (e.g. `profile.jpg`) and update the path in `hugo.yaml` → `homeInfoParams`.
-- [ ] **Email** — `hugo.yaml` `socialIcons` (the `mailto:` line) **and**
-      `content/about.md` / `content/cv.md`.
-- [ ] **About** (`content/about.md`) — current research focus, education
-      (school + year), trim the interests list to what's real.
-- [ ] **Publications** (`content/publications/_index.md`) — the 3 entries are
-      **fake samples**; replace or delete them. Remove the page + menu item if
-      you have none yet.
-- [ ] **Projects** (`content/projects/_index.md`) — flesh out the U-Net entry,
-      add/remove projects.
-- [ ] **CV** (`content/cv.md`) — fill experience/education/skills; add
-      `static/cv.pdf` to enable the download link.
-- [ ] **Blog posts** — the 3 posts in `content/posts/` are starter drafts.
-      Edit (fix `[PLACEHOLDER]` bits, verify the code runs) or replace them.
-- [ ] **Google Scholar / ORCID** — uncomment + fill the `socialIcons` lines in
-      `hugo.yaml` if you have them.
-- [ ] **baseURL** — only change if you use a custom domain (CI overrides it for
-      the default `*.github.io` URL automatically).
+- [ ] Replace `static/images/profile.svg` with a real profile photo if desired,
+      then update the image path in `hugo.yaml` -> `homeInfoParams`.
+- [ ] Review the public email address in `hugo.yaml`, `content/about.md`, and
+      `content/cv.md`.
+- [ ] Add education details to `content/about.md` or `content/cv.md`.
+- [ ] Add real publication entries, set `draft: false` in
+      `content/publications/_index.md`, and add the Publications menu entry back
+      to `hugo.yaml`.
+- [ ] Review the draft posts in `content/posts/`; publish each one only after
+      verifying the personal details, dataset details, and code examples.
+- [ ] Add `static/cv.pdf` and a download link from `content/cv.md` if you want a
+      PDF CV. Remove private address and phone details before publishing a PDF.
+- [ ] Add Google Scholar or ORCID links to `hugo.yaml` if you want them shown.
+- [ ] Change `baseURL` only if you use a custom domain. The GitHub Actions
+      workflow overrides it for the default `*.github.io` URL.
 
 ---
 

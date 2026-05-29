@@ -9,21 +9,47 @@ ShowWordCount: false
 hideMeta: true
 ---
 
-A few things I've built or contributed to. See [github.com/larry1995](https://github.com/larry1995)
-for the full list.
+Selected software and analysis work. Public code is available on
+[GitHub](https://github.com/larry1995).
 
-### U-Net image segmentation
+### snRNA-seq demultiplexing pipelines
 
-A deep-learning image-segmentation project built around the U-Net architecture
-(Python). *[PLACEHOLDER: one or two sentences on what it segments and why.]*
-[**Code →**](https://github.com/larry1995/U-Net-based-image-segmentation)
+Pipelines for SNP-based demultiplexing of single-nucleus RNA-seq data using
+Sanger sequencing evidence. This work supports beta-cell heterogeneity analysis
+in aging-related type 2 diabetes research.
 
-### [PLACEHOLDER: Project name]
+[Code](https://github.com/larry1995/SNPAnalysis_BetaCell)
 
-*[Short description — what it does, your role, the stack. Link to the repo,
-docs, or a demo.]*
-[**Code →**](https://github.com/larry1995)
+### Mitochondrial mutation burden
 
-> Add or remove entries to match what you want to feature. If you'd rather not
-> have a Projects page, delete this file and its **Projects** menu entry in
-> `hugo.yaml`.
+Single-nucleus analysis work investigating mitochondrial mutation burden.
+
+[Code](https://github.com/larry1995/MitochondriaMutationBurden)
+
+### Cancer-detection feature engineering
+
+Machine-learning and statistical analysis work on genomic data for cancer
+detection, including XGBoost modeling, whole-exome sequencing analysis, TCGA and
+ICGC record curation, variant calling, and genomic feature selection.
+
+### U-Net-based image segmentation
+
+A Python image-recognition project using U-Net and FCN models for pathological
+image analysis. The workflow included image preprocessing, ground-truth mask
+creation, model training, and performance evaluation on rat-model data.
+
+[Code](https://github.com/larry1995/U-Net-based-image-segmentation)
+
+### Interactive multi-omics studio
+
+An online 3D interactive multi-omics analysis studio built with Laravel, PHP, R
+Shiny, MySQL, and Git. The tool connected transcriptome, proteome, and
+metabolome analysis views, including PPI networks, pathway analysis, 3D volcano
+plots, and UpSet plots.
+
+### CentralStrengthKB
+
+A FastAPI and Jinja2 query interface over an evidence-based literature corpus,
+designed to search relevant posts and the verified primary papers behind them.
+
+[Code](https://github.com/larry1995/CentralStrengthKB)

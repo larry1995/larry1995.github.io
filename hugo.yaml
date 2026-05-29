@@ -1,9 +1,6 @@
 # =============================================================================
-# Hao Cheng — personal academic site (Hugo + PaperMod)
+# Hao Cheng personal site (Hugo + PaperMod)
 # Theme: adityatelange/hugo-PaperMod (git submodule, pinned to v8.0)
-#
-# REPLACE-ME items are marked with [PLACEHOLDER...]. See README.md for the
-# full customization checklist.
 # =============================================================================
 
 # For a GitHub Pages USER site, the repo must be named larry1995.github.io
@@ -65,12 +62,15 @@ params:
   social:
     twitter: ""          # your X/Twitter handle (without @), optional
     facebook_admin: ""   # optional
-  description: "Hao Cheng — bioinformatician & software developer at the Buck Institute for Research on Aging. Notes on single-cell genomics, aging biology, and reproducible pipelines."
-  keywords: ["bioinformatics", "single-cell", "aging", "genomics", "computational biology"]
+  description: "Personal site for Hao Cheng, a Bioinformatics Scientist at the Buck Institute for Research on Aging."
+  keywords: ["bioinformatics", "single-cell", "aging", "genomics", "machine learning", "variant calling"]
   DateFormat: "2006-01-02"          # matches the reference site's YYYY-MM-DD dates
 
   defaultTheme: auto                # light/dark, follows the OS by default
   disableThemeToggle: false
+
+  label:
+    text: "Hao Cheng (He/Him/His)"
 
   ShowReadingTime: true
   ShowWordCount: true
@@ -90,15 +90,17 @@ params:
   mainSections:
     - posts
 
-  # Homepage hero: greeting + circular avatar + short intro, then recent posts.
+  # Homepage intro: name, initials avatar, and concise positioning.
   homeInfoParams:
-    Title: "Hi, I'm Hao Cheng 👋"
+    Title: "Hao Cheng"
     Content: |
-      <img src="/images/profile.svg" alt="Hao Cheng" class="home-avatar">
+      <img src="/images/profile.svg" alt="HC initials avatar" class="home-avatar">
 
-      I'm a **bioinformatician and software developer** at the [**Buck Institute for Research on Aging**](https://www.buckinstitute.org/), working on the computational biology of aging — single-cell genomics, cell identity, and reproducible analysis pipelines.
+      I'm a **Bioinformatics Scientist**.
 
-      This site is where I keep notes: technical how-tos, short method post-mortems, and the occasional post that has nothing to do with genomics. Recent writing is below — more under [**Blog**](/posts/).
+      I work at the [**Buck Institute for Research on Aging**](https://www.buckinstitute.org/), where my work centers on single-nucleus RNA sequencing, Sanger sequencing, beta-cell heterogeneity, and reproducible genomics pipelines.
+
+      Start with [**About**](/about/) for context, [**Projects**](/projects/) for selected work, or [**CV**](/cv/) for a short professional summary.
 
   socialIcons:
     - name: github
@@ -109,14 +111,7 @@ params:
       url: "https://www.linkedin.com/in/hao-cheng-761312170/"
     - name: email
       title: "Email"
-      url: "mailto:[PLACEHOLDER-your-email@example.com]"
-    # Uncomment + fill in once you have them:
-    # - name: googlescholar
-    #   title: "Google Scholar"
-    #   url: "https://scholar.google.com/citations?user=PLACEHOLDER"
-    # - name: orcid
-    #   title: "ORCID"
-    #   url: "https://orcid.org/0000-0000-0000-0000"
+      url: "mailto:larry1995ch@gmail.com"
     - name: rss
       title: "RSS"
       url: "index.xml"
@@ -146,31 +141,15 @@ menu:
       name: About
       url: /about/
       weight: 10
-    - identifier: posts
-      name: Blog
-      url: /posts/
-      weight: 20
-    - identifier: publications
-      name: Publications
-      url: /publications/
-      weight: 30
     - identifier: projects
       name: Projects
       url: /projects/
-      weight: 40
+      weight: 20
     - identifier: cv
       name: CV
       url: /cv/
-      weight: 50
-    - identifier: archives
-      name: Archive
-      url: /archives/
-      weight: 60
-    - identifier: tags
-      name: Tags
-      url: /tags/
-      weight: 70
+      weight: 30
     - identifier: search
       name: Search
       url: /search/
-      weight: 80
+      weight: 40
