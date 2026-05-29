@@ -1,0 +1,15 @@
+{{- /*
+  Compatibility shim for PaperMod v8.0 on Hugo >= 0.162.
+
+  PaperMod's opengraph.html, twitter_cards.html and schema_json.html call
+  `partial "partials/templates/_funcs/get-page-images"` with a superfluous
+  "partials/" prefix. Older Hugo tolerated that prefix; Hugo 0.162 treats it as
+  an unresolved name and fails the build on every page that emits social/SEO
+  meta tags (home, term pages, etc.).
+
+  This file satisfies that exact (mis-prefixed) partial name and simply delegates
+  to the theme's real partial. It lives in the project's layouts/ (not the theme
+  submodule), so it survives `git submodule update` and becomes a harmless no-op
+  if upstream ever drops the prefix.
+*/ -}}
+{{- return partial "templates/_funcs/get-page-images" . -}}

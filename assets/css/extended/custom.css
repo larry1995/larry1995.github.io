@@ -1,0 +1,44 @@
+/* =========================================================================
+   Custom overrides for Hao Cheng's site.
+   PaperMod auto-loads every .css file under assets/css/extended/.
+   Kept intentionally small so theme updates don't fight these rules.
+   ========================================================================= */
+
+/* Reference-site (yfhe.net / Fluid) accent: GitHub-blue links, cyan on hover. */
+:root {
+  --accent: #0366d6;
+  --accent-hover: #30a9de;
+}
+
+/* Blue links inside article/page content (PaperMod default is underline only). */
+.post-content a,
+.post-content a code {
+  color: var(--accent);
+  box-shadow: 0 1px 0 rgba(3, 102, 214, 0.30);
+}
+.post-content a:hover,
+.post-content a:hover code {
+  color: var(--accent-hover);
+  box-shadow: 0 1px 0 var(--accent-hover);
+}
+
+/* Circular avatar in the homepage intro. */
+.home-avatar {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0.25rem auto 1.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* A touch more breathing room + readable line length in the home intro. */
+.entry-content {
+  line-height: 1.65;
+}
+
+/* Slightly tighter, calmer section-page lists (Publications / Projects). */
+.post-single .post-content h3 {
+  margin-top: 1.6rem;
+}
